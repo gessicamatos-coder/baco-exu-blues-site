@@ -1,0 +1,40 @@
+{
+  "categories": [
+    { "id": "music", "name": "Música" },
+    { "id": "merch", "name": "Merch" }
+  ],
+  "products": [
+    {
+      "id": "1",
+      "name": "CD \"Esú\"",
+      "description": "CD oficial (edição de colecionador).",
+      "price": 15.99,
+      "category": "music",
+      "image": "images/cd.png"
+    },
+    {
+      "id": "2",
+      "name": "Camiseta \"Blues\"",
+      "description": "Camiseta preta com estampa inspirada no universo do Baco.",
+      "price": 24.99,
+      "category": "merch",
+      "image": "images/camiseta.png"
+    },
+    {
+      "id": "3",
+      "name": "Poster \"Baco Tour\"",
+      "description": "Poster em alta qualidade (A3).",
+      "price": 9.99,
+      "category": "merch",
+      "image": "images/poster.png"
+    },
+    {
+      "id": "4",
+      "name": "Boné \"Exu do Blues\"",
+      "description": "Boné ajustável com bordado frontal.",
+      "price": 19.99,
+      "category": "merch",
+      "image": "images/bone.png"
+    }
+  ]
+}
